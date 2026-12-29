@@ -392,7 +392,7 @@ version = "1.0.7"
 deps = ["CEnum", "EnzymeCore", "Enzyme_jll", "GPUCompiler", "InteractiveUtils", "LLVM", "Libdl", "LinearAlgebra", "Logging", "ObjectFile", "PrecompileTools", "Preferences", "Printf", "Random", "ScopedValues", "SparseArrays"]
 path = "../../.."
 uuid = "7da242da-08ed-463a-9acd-ee780be4f1d9"
-version = "0.13.239"
+version = "0.13.240"
 
     [deps.Enzyme.extensions]
     EnzymeBFloat16sExt = "BFloat16s"
@@ -1010,9 +1010,9 @@ version = "1.11.0"
 
 [[deps.LazyJLLWrappers]]
 deps = ["Artifacts", "Libdl", "Pkg", "Preferences", "TOML"]
-git-tree-sha1 = "4753919f2a12d14862eab9e4e4cfa2ed08af48d3"
+git-tree-sha1 = "1494ac2ac753a4a06751f9b311db4fc8083f82f5"
 uuid = "21706172-204c-4d4f-5420-656854206f44"
-version = "1.2.7"
+version = "1.2.8"
 
 [[deps.LazyModules]]
 git-tree-sha1 = "a560dd966b386ac9ae60bdd3a3d3a326062d3c3e"
